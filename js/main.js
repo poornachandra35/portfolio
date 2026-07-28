@@ -39,19 +39,35 @@
     }, {offset: '80%'});
     
     
-    // Porfolio isotope and filter
-    var portfolioIsotope = $('.portfolio-container').isotope({
-        itemSelector: '.portfolio-item',
-        layoutMode: 'fitRows'
-    });
+    // Portfolio isotope and filter
+var $portfolio = $('.portfolio-container');
 
-    $('#portfolio-flters li').on('click', function () {
-        $("#portfolio-flters li").removeClass('filter-active');
-        $(this).addClass('filter-active');
+var portfolioIsotope = $portfolio.isotope({
+    itemSelector: '.portfolio-item',
+    layoutMode: 'fitRows'
+});
 
-        portfolioIsotope.isotope({filter: $(this).data('filter')});
+// Hide extra projects AFTER Isotope initializes
+$(".more-project").hide();
+
+// Force Isotope to reload items and recalculate layout
+portfolioIsotope.isotope('reloadItems');
+portfolioIsotope.isotope('layout');
+
+// Run another layout after the browser finishes rendering
+setTimeout(function () {
+    portfolioIsotope.isotope('reloadItems');
+    portfolioIsotope.isotope('layout');
+}, 100);
+
+$('#portfolio-flters li').on('click', function () {
+    $("#portfolio-flters li").removeClass('filter-active');
+    $(this).addClass('filter-active');
+
+    portfolioIsotope.isotope({
+        filter: $(this).data('filter')
     });
-    
+});
     
     // Review slider
     $('.review-slider').slick({

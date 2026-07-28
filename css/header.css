@@ -1,0 +1,81 @@
+/* ================= HEADER ================= */
+
+.header {
+    position: relative;
+    background: #ffffff;
+}
+
+.header .content-inner {
+    padding: 100px 30px;
+    background: url(../img/profile1.png) right bottom no-repeat;
+    background-size: contain;
+}
+
+.header p {
+    color: #FF6F61;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    color: #222222;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.header h2 {
+    display: inline-block;
+    margin: 0;
+    height: 25px;
+    font-size: 25px;
+}
+
+.header .typed-text {
+    display: none;
+}
+
+.header .typed-cursor {
+    font-size: 25px;
+    font-weight: 300;
+    color: #222222;
+}
+/* ================= MOBILE FIX ================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        text-align: center;
+    }
+
+    .header .content-inner {
+        background: none;                /* remove bg image */
+        padding: 70px 20px 30px;
+    }
+
+    .header h1 {
+        font-size: 34px;
+    }
+
+    .header p {
+        font-size: 18px;
+    }
+
+    .header .typed-text {
+        display: none;
+        font-size: 16px;
+        margin-top: 8px;
+    }
+
+    /* Image below text */
+   .header::after {
+        content: "";
+        display: block;
+        margin: 20px auto 0;
+        width: 220px;
+        height: 220px;
+        background: url(../img/profile1.png) center no-repeat;
+        background-size: contain;
+        border-radius: 12px;
+    }
+}

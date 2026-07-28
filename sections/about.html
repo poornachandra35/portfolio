@@ -1,209 +1,252 @@
-            <!-- About Start -->
-            <div class="about" id="about">
-                <div class="content-inner">
-                    <div class="content-header">
-                        <h2>About Me</h2>
+<!-- About Start -->
+<div class="about" id="about">
+    <div class="content-inner">
+        <div class="content-header">
+            <h2>About Me</h2>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-md-6 col-lg-5">
+                <img src="img/about.jpg" alt="Image">
+            </div>
+
+            <div class="col-md-6 col-lg-7">
+                <p>
+                    I am an MCA graduate specializing in Java Backend Development with hands-on
+                    experience in building scalable enterprise applications using Java, Spring Boot,
+                    Spring Security, Microservices, Kafka, Docker, and MySQL. I enjoy designing
+                    RESTful APIs, implementing event-driven architectures, and developing cloud-ready
+                    backend systems that solve real-world problems. I am passionate about writing
+                    clean, maintainable code and continuously learning modern technologies including
+                    Spring AI, Generative AI, and cloud-native development.
+                </p>
+
+                <a class="btn" href="#contact">Hire Me</a>
+            </div>
+        </div>
+
+        <center>
+            <small style="font-size:20px;" id="skillHint" class="text-muted skill-hint">
+                <br><br>
+                Click on a skill to see what I've worked on
+            </small>
+        </center>
+
+        <div class="row">
+
+            <!-- LEFT COLUMN -->
+            <div class="col-md-6">
+                <div class="skills">
+
+                    <!-- JAVA -->
+                    <div class="skill-item" onclick="toggleDetails('java-details')">
+                        <div class="skill-name">
+                            <p>Java</p>
+                            <p>95% <span class="expand-indicator">+</span></p>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="95"></div>
+                        </div>
+
+                        <div class="skill-details" id="java-details">
+                            <ul>
+                                <li>Core Java & Object-Oriented Programming</li>
+                                <li>Collections Framework & Exception Handling</li>
+                                <li>Java 8 Features (Streams & Lambda)</li>
+                                <li>Multithreading & Concurrency</li>
+                                <li>JDBC & Enterprise Backend Development</li>
+                            </ul>
+                        </div>
                     </div>
-                    <div class="row align-items-center">
-                        <div class="col-md-6 col-lg-5">
-                            <img src="img/about.jpg" alt="Image">
+
+                    <!-- SPRING BOOT -->
+                    <div class="skill-item" onclick="toggleDetails('spring-details')">
+                        <div class="skill-name">
+                            <p>Spring Boot</p>
+                            <p>90%</p>
                         </div>
-                        <div class="col-md-6 col-lg-7">
-                            <p>
-                                I’m an MCA student who enjoys building reliable and scalable backend systems.
-                                I like writing clean, easy-to-understand code that solves real-world problems,
-                                and I’m always curious about how things work behind the scenes. Whether it’s working on
-                                projects,
-                                participating in hackathons, or learning about cloud and security, I bring full focus
-                                and energy.
-                                I’m excited to keep growing and applying this mindset as I build my career in tech.
-                            </p>
-                            <a class="btn" href="#contact">Hire Me</a>
+
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="90"></div>
+                        </div>
+
+                        <div class="skill-details" id="spring-details">
+                            <ul>
+                                <li>Spring Boot REST API Development</li>
+                                <li>Spring MVC & Spring Data JPA</li>
+                                <li>Spring Security & JWT Authentication</li>
+                                <li>Spring Cloud & OpenFeign</li>
+                                <li>Spring AI Integration</li>
+                            </ul>
                         </div>
                     </div>
-                    <center> <small style=font-size:20px; id="skillHint" class="text-muted skill-hint">
-                            <br> <br>Click on a skill to see what I’ve worked on
-                        </small></center>
-                    <div class="row">
 
-                        <!-- LEFT COLUMN -->
-                        <div class="col-md-6">
-                            <div class="skills">
-
-                                <!-- PYTHON -->
-                                <div class="skill-item" onclick="toggleDetails('python-details')">
-                                    <div class="skill-name">
-                                        <p>Python</p>
-                                        <p>90% <span class="expand-indicator">+</span></p>
-                                    </div>
-
-                                    <div class="progress">
-                                        <div class="progress-bar" aria-valuenow="90"></div>
-                                    </div>
-                                    <div class="skill-details" id="python-details">
-                                        <ul>
-                                            <li>Advanced OOP & Design Patterns</li>
-                                            <li>Data Structures & Algorithmic Optimization</li>
-                                            <li>Concurrency & Async Programming</li>
-                                            <li>Automation & Scripting for DevOps</li>
-                                            <li>Backend Architecture Design</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                                <!-- FASTAPI & FLASK -->
-                                <div class="skill-item" onclick="toggleDetails('backend-details')">
-                                    <div class="skill-name">
-                                        <p>FastAPI & Flask</p>
-                                        <p>85%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" aria-valuenow="85"></div>
-                                    </div>
-                                    <div class="skill-details" id="backend-details">
-                                        <ul>
-                                            <li>REST API Design & Versioning</li>
-                                            <li>JWT & OAuth2 Authentication</li>
-                                            <li>Async APIs with FastAPI</li>
-                                            <li>Dependency Injection & Middleware</li>
-                                            <li>Production-ready API Structuring</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                                <!-- REACT -->
-                                <div class="skill-item" onclick="toggleDetails('react-details')">
-                                    <div class="skill-name">
-                                        <p>React.js</p>
-                                        <p>50%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" aria-valuenow="50"></div>
-                                    </div>
-                                    <div class="skill-details" id="react-details">
-                                        <ul>
-                                            <li>Component-driven Architecture</li>
-                                            <li>State Management (Hooks & Context)</li>
-                                            <li>API Integration & Async Data Handling</li>
-                                            <li>Reusable UI Components</li>
-                                            <li>Frontend–Backend Integration</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                                <!-- REST + GRAPHQL -->
-                                <div class="skill-item" onclick="toggleDetails('api-details')">
-                                    <div class="skill-name">
-                                        <p>REST APIs & GraphQL</p>
-                                        <p>85%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" aria-valuenow="85"></div>
-                                    </div>
-                                    <div class="skill-details" id="api-details">
-                                        <ul>
-                                            <li>RESTful API Design Principles</li>
-                                            <li>GraphQL Queries, Mutations & Schemas</li>
-                                            <li>API Security & Rate Limiting</li>
-                                            <li>Microservices Communication</li>
-                                            <li>Performance Optimization & Caching</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                            </div>
+                    <!-- REACT -->
+                    <div class="skill-item" onclick="toggleDetails('react-details')">
+                        <div class="skill-name">
+                            <p>React.js</p>
+                            <p>70%</p>
                         </div>
 
-
-                        <div class="col-md-6">
-                            <div class="skills">
-
-                                <!-- DATABASES -->
-                                <div class="skill-item" onclick="toggleDetails('db-details')">
-                                    <div class="skill-name">
-                                        <p>SQL & Databases (MySQL, PostgreSQL)</p>
-                                        <p>80%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" aria-valuenow="80"></div>
-                                    </div>
-                                    <div class="skill-details" id="db-details">
-                                        <ul>
-                                            <li>Schema Design & Normalization</li>
-                                            <li>Query Optimization & Indexing</li>
-                                            <li>Transactions & ACID Compliance</li>
-                                            <li>ORM Optimization (SQLAlchemy)</li>
-                                            <li>Database Performance Tuning</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                                <!-- DOCKER & CI/CD -->
-                                <div class="skill-item" onclick="toggleDetails('devops-details')">
-                                    <div class="skill-name">
-                                        <p>Docker & CI/CD (GitHub Actions)</p>
-                                        <p>75%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" aria-valuenow="75"></div>
-                                    </div>
-                                    <div class="skill-details" id="devops-details">
-                                        <ul>
-                                            <li>Dockerizing Backend Applications</li>
-                                            <li>Multi-stage Docker Builds</li>
-                                            <li>CI/CD Pipelines with GitHub Actions</li>
-                                            <li>Automated Testing & Deployment</li>
-                                            <li>Environment-based Configuration</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                                <!-- CLOUD -->
-                                <div class="skill-item" onclick="toggleDetails('cloud-details')">
-                                    <div class="skill-name">
-                                        <p>Cloud (AWS, GCP)</p>
-                                        <p>70%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" aria-valuenow="70"></div>
-                                    </div>
-                                    <div class="skill-details" id="cloud-details">
-                                        <ul>
-                                            <li>Cloud-native Architecture</li>
-                                            <li>Compute, Storage & Networking</li>
-                                            <li>IAM & Security Best Practices</li>
-                                            <li>Deployments on AWS & GCP</li>
-                                            <li>Cost Optimization Strategies</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                                <!-- AI / ML -->
-                                <div class="skill-item" onclick="toggleDetails('ai-details')">
-                                    <div class="skill-name">
-                                        <p>AI / ML & NLP</p>
-                                        <p>70%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" aria-valuenow="70"></div>
-                                    </div>
-                                    <div class="skill-details" id="ai-details">
-                                        <ul>
-                                            <li>Machine Learning Model Pipelines</li>
-                                            <li>NLP with Transformers & spaCy</li>
-                                            <li>Model Deployment & Inference APIs</li>
-                                            <li>Data Preprocessing & Feature Engineering</li>
-                                            <li>AI-powered Application Integration</li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                            </div>
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="70"></div>
                         </div>
 
+                        <div class="skill-details" id="react-details">
+                            <ul>
+                                <li>Reusable Components</li>
+                                <li>React Hooks</li>
+                                <li>Axios API Integration</li>
+                                <li>Responsive UI Development</li>
+                                <li>Frontend–Backend Integration</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- REST APIs -->
+                    <div class="skill-item" onclick="toggleDetails('api-details')">
+                        <div class="skill-name">
+                            <p>REST APIs & Microservices</p>
+                            <p>90%</p>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="90"></div>
+                        </div>
+
+                        <div class="skill-details" id="api-details">
+                            <ul>
+                                <li>RESTful API Design</li>
+                                <li>Microservices Architecture</li>
+                                <li>API Gateway & Service Discovery</li>
+                                <li>OpenFeign Communication</li>
+                                <li>JSON, HTTP & HTTPS</li>
+                            </ul>
+                        </div>
                     </div>
 
                 </div>
             </div>
-            <!-- About End -->
+                    <!-- RIGHT COLUMN -->
+            <div class="col-md-6">
+                <div class="skills">
 
+                    <!-- DATABASE -->
+                    <div class="skill-item" onclick="toggleDetails('db-details')">
+                        <div class="skill-name">
+                            <p>MySQL</p>
+                            <p>85%</p>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="85"></div>
+                        </div>
+
+                        <div class="skill-details" id="db-details">
+                            <ul>
+                                <li>Database Design & Normalization</li>
+                                <li>Complex SQL Queries</li>
+                                <li>Indexing & Performance Optimization</li>
+                                <li>Transactions & ACID Compliance</li>
+                                <li>Spring Data JPA Integration</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- DOCKER -->
+                    <div class="skill-item" onclick="toggleDetails('devops-details')">
+                        <div class="skill-name">
+                            <p>Docker & GitHub Actions</p>
+                            <p>85%</p>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="85"></div>
+                        </div>
+
+                        <div class="skill-details" id="devops-details">
+                            <ul>
+                                <li>Docker Containerization</li>
+                                <li>Docker Compose</li>
+                                <li>CI/CD using GitHub Actions</li>
+                                <li>Application Deployment</li>
+                                <li>Environment Configuration</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- KAFKA -->
+                    <div class="skill-item" onclick="toggleDetails('kafka-details')">
+                        <div class="skill-name">
+                            <p>Apache Kafka</p>
+                            <p>80%</p>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="80"></div>
+                        </div>
+
+                        <div class="skill-details" id="kafka-details">
+                            <ul>
+                                <li>Event-Driven Architecture</li>
+                                <li>Producer & Consumer APIs</li>
+                                <li>Asynchronous Communication</li>
+                                <li>Notification Services</li>
+                                <li>Payment Workflow Integration</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- SPRING AI -->
+                    <div class="skill-item" onclick="toggleDetails('ai-details')">
+                        <div class="skill-name">
+                            <p>Spring AI & Generative AI</p>
+                            <p>80%</p>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="80"></div>
+                        </div>
+
+                        <div class="skill-details" id="ai-details">
+                            <ul>
+                                <li>Spring AI Framework</li>
+                                <li>LLM API Integration (Gemini)</li>
+                                <li>Prompt Engineering</li>
+                                <li>Retrieval-Augmented Generation (RAG)</li>
+                                <li>AI Agent Concepts</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- GIT -->
+                    <div class="skill-item" onclick="toggleDetails('git-details')">
+                        <div class="skill-name">
+                            <p>Git, Linux & Cloud</p>
+                            <p>80%</p>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" aria-valuenow="80"></div>
+                        </div>
+
+                        <div class="skill-details" id="git-details">
+                            <ul>
+                                <li>Git & GitHub Version Control</li>
+                                <li>Linux/Bash Basics</li>
+                                <li>AWS Cloud Fundamentals</li>
+                                <li>REST API Testing using Postman</li>
+                                <li>JUnit & Mockito Testing</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+<!-- About End -->
