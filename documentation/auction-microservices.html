@@ -1,0 +1,3287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Auction Microservices Platform | Documentation</title>
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+<i class="fa-solid fa-gavel"></i>
+Auction Platform
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#nav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="nav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#overview">Overview</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#features">Features</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#tech">Technology</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#architecture">Architecture</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#microservices">Microservices</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<span class="badge bg-warning text-dark mb-3">
+
+Enterprise Java Project
+
+</span>
+
+<h1 class="display-4 fw-bold">
+
+Auction Microservices Platform
+
+</h1>
+
+<p class="lead mt-4">
+
+A scalable enterprise-grade online auction platform developed
+using Spring Boot Microservices architecture with Kafka,
+Docker, JWT Authentication, API Gateway, Eureka Discovery,
+MySQL, ELK Stack and Resilience4j.
+
+</p>
+
+<div class="mt-4">
+
+<a href="https://github.com/poornachandra35/Auction-Service"
+
+class="btn btn-primary btn-lg"
+
+target="_blank">
+
+<i class="fab fa-github"></i>
+
+View Source
+
+</a>
+
+<a href="#overview"
+
+class="btn btn-outline-light btn-lg ms-3">
+
+Read Documentation
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-6 text-center">
+
+<img src="img/hero-banner.png"
+
+class="img-fluid hero-image"
+
+alt="Auction Platform">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= STATS ================= -->
+
+<section class="stats py-5">
+
+<div class="container">
+
+<div class="row text-center">
+
+<div class="col-md-3">
+
+<h2>6+</h2>
+
+<p>Microservices</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2>20+</h2>
+
+<p>REST APIs</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2>Kafka</h2>
+
+<p>Event Driven</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2>JWT</h2>
+
+<p>Secure Authentication</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= OVERVIEW ================= -->
+
+<section id="overview" class="py-5">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-12">
+
+<h2 class="section-title">
+
+Project Overview
+
+</h2>
+
+<hr>
+
+<p>
+
+Auction Microservices Platform is a distributed web application
+designed to simulate a real-world online auction ecosystem.
+
+The platform enables sellers to upload products,
+buyers to participate in live bidding,
+automatic winner selection,
+secure payment processing,
+and notification delivery through an event-driven architecture.
+
+</p>
+
+<p>
+
+Unlike traditional monolithic applications,
+this platform follows the Microservices Architecture,
+where each business module operates independently.
+
+The services communicate through REST APIs,
+Spring Cloud OpenFeign,
+and Apache Kafka,
+ensuring loose coupling,
+high scalability,
+fault tolerance,
+and easier maintenance.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FEATURES ================= -->
+
+<section id="features" class="bg-light py-5">
+
+<div class="container">
+
+<h2 class="section-title text-center mb-5">
+
+Key Features
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-user fa-3x text-primary mb-3"></i>
+
+<h4>User Authentication</h4>
+
+<p>
+
+Secure JWT authentication with role-based authorization for Admin,
+Seller and Bidder.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-box-open fa-3x text-success mb-3"></i>
+
+<h4>Item Management</h4>
+
+<p>
+
+Sellers can upload products,
+manage categories,
+images,
+descriptions and pricing.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-gavel fa-3x text-danger mb-3"></i>
+
+<h4>Real-Time Auction</h4>
+
+<p>
+
+Users participate in auctions with live bidding,
+automatic winner selection,
+and bid tracking.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-credit-card fa-3x text-warning mb-3"></i>
+
+<h4>Payment Module</h4>
+
+<p>
+
+Integrated payment processing with secure verification
+and automatic payment status updates.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-bell fa-3x text-info mb-3"></i>
+
+<h4>Notification Service</h4>
+
+<p>
+
+Kafka-powered notifications keep bidders informed
+about auctions,
+payments,
+and winner announcements.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-chart-line fa-3x text-secondary mb-3"></i>
+
+<h4>Monitoring & Logging</h4>
+
+<p>
+
+Centralized logging using the ELK Stack
+provides efficient monitoring,
+troubleshooting,
+and analytics.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TECH STACK ================= -->
+
+<section id="tech" class="py-5">
+
+<div class="container">
+
+<h2 class="section-title text-center mb-5">
+
+Technology Stack
+
+</h2>
+
+<div class="row text-center g-4">
+
+<div class="col-md-3">
+<div class="tech-card">
+<i class="fab fa-java fa-4x text-danger"></i>
+<h5>Java 17</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="tech-card">
+<i class="fas fa-leaf fa-4x text-success"></i>
+<h5>Spring Boot</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="tech-card">
+<i class="fas fa-network-wired fa-4x text-primary"></i>
+<h5>Microservices</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="tech-card">
+<i class="fab fa-docker fa-4x text-info"></i>
+<h5>Docker</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="tech-card">
+<i class="fas fa-database fa-4x text-warning"></i>
+<h5>MySQL</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="tech-card">
+<i class="fas fa-shield-halved fa-4x text-success"></i>
+<h5>JWT</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="tech-card">
+<i class="fas fa-bolt fa-4x text-danger"></i>
+<h5>Kafka</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="tech-card">
+<i class="fas fa-chart-bar fa-4x text-dark"></i>
+<h5>ELK Stack</h5>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ARCHITECTURE ================= -->
+
+<section id="architecture" class="bg-light py-5">
+
+<div class="container">
+
+<h2 class="text-center mb-5">
+
+System Architecture
+
+</h2>
+
+<div class="text-center">
+<div id="documentation-gallery">
+
+<a href="img/architecture-diagram.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/architecture-diagram.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+
+
+<!-- <img src="img/architecture-diagram.png" -->
+
+
+</div>
+
+<div class="mt-5">
+
+<p>
+
+The platform follows a cloud-native Microservices Architecture.
+
+Each business capability is deployed independently and communicates
+through REST APIs and Apache Kafka.
+
+API Gateway acts as the single entry point,
+while Eureka Discovery dynamically locates services.
+
+Kafka enables asynchronous communication,
+improving scalability and reducing service dependency.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    MICROSERVICES OVERVIEW
+=========================================================== -->
+
+<section id="microservices" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<span class="badge bg-primary">Core Architecture</span>
+
+<h2 class="display-5 fw-bold mt-3">
+
+Microservices Architecture
+
+</h2>
+
+<p class="lead text-muted">
+
+The Auction Platform follows a cloud-native microservices architecture,
+where each service is independently developed, deployed and scaled.
+
+Every service owns its own business logic and communicates using
+REST APIs and Apache Kafka events.
+
+</p>
+
+</div>
+
+<div class="row text-center g-4">
+
+<div class="col-md-2">
+<div class="card border-0 shadow h-100 p-4">
+<i class="fa-solid fa-user fa-3x text-primary mb-3"></i>
+<h6>User Service</h6>
+</div>
+</div>
+
+<div class="col-md-2">
+<div class="card border-0 shadow h-100 p-4">
+<i class="fa-solid fa-box fa-3x text-success mb-3"></i>
+<h6>Item Service</h6>
+</div>
+</div>
+
+<div class="col-md-2">
+<div class="card border-0 shadow h-100 p-4">
+<i class="fa-solid fa-gavel fa-3x text-danger mb-3"></i>
+<h6>Auction Service</h6>
+</div>
+</div>
+
+<div class="col-md-2">
+<div class="card border-0 shadow h-100 p-4">
+<i class="fa-solid fa-credit-card fa-3x text-warning mb-3"></i>
+<h6>Payment Service</h6>
+</div>
+</div>
+
+<div class="col-md-2">
+<div class="card border-0 shadow h-100 p-4">
+<i class="fa-solid fa-bell fa-3x text-info mb-3"></i>
+<h6>Notification Service</h6>
+</div>
+</div>
+
+<div class="col-md-2">
+<div class="card border-0 shadow h-100 p-4">
+<i class="fa-solid fa-cloud fa-3x text-secondary mb-3"></i>
+<h6>Gateway</h6>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    USER SERVICE
+=========================================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+<div id="documentation-gallery">
+
+<a href="img/user-service.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/user-service.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+
+
+</div>
+
+<div class="col-lg-6">
+
+<h2 class="fw-bold">
+
+<i class="fa-solid fa-user text-primary"></i>
+
+User Service
+
+</h2>
+
+<p class="mt-4">
+
+The User Service manages authentication,
+authorization,
+user registration,
+login,
+profile management
+and role assignment.
+
+It acts as the identity provider for the
+entire application.
+
+JWT tokens are generated after successful login
+and verified by the API Gateway before
+allowing access to secured resources.
+
+</p>
+
+<h5 class="mt-4">
+
+Responsibilities
+
+</h5>
+
+<ul>
+
+<li>User Registration</li>
+
+<li>Login Authentication</li>
+
+<li>Password Encryption (BCrypt)</li>
+
+<li>JWT Token Generation</li>
+
+<li>Role Based Authorization</li>
+
+<li>Profile Management</li>
+
+<li>User Preferences</li>
+
+</ul>
+
+<h5>
+
+Technology Used
+
+</h5>
+
+<div class="mt-3">
+
+<span class="badge bg-primary">Spring Boot</span>
+
+<span class="badge bg-success">Spring Security</span>
+
+<span class="badge bg-warning text-dark">JWT</span>
+
+<span class="badge bg-danger">MySQL</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    ITEM SERVICE
+=========================================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="row align-items-center flex-lg-row-reverse">
+
+<div class="col-lg-6">
+<div id="documentation-gallery">
+
+<a href="img/item-service.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/item-service.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+
+
+</div>
+
+<div class="col-lg-6">
+
+<h2 class="fw-bold">
+
+<i class="fa-solid fa-box text-success"></i>
+
+Item Service
+
+</h2>
+
+<p class="mt-4">
+
+The Item Service enables sellers to create,
+update,
+delete
+and manage auction items.
+
+Whenever a seller uploads a new item,
+an event is published to Kafka,
+allowing the Notification Service
+to notify interested bidders automatically.
+
+</p>
+
+<h5>
+
+Responsibilities
+
+</h5>
+
+<ul>
+
+<li>Create Item</li>
+
+<li>Edit Item</li>
+
+<li>Delete Item</li>
+
+<li>Upload Images</li>
+
+<li>Manage Categories</li>
+
+<li>Kafka Producer</li>
+
+<li>Inventory Management</li>
+
+</ul>
+
+<h5>
+
+Technology Used
+
+</h5>
+
+<div class="mt-3">
+
+<span class="badge bg-primary">Spring Boot</span>
+
+<span class="badge bg-danger">Kafka</span>
+
+<span class="badge bg-success">MySQL</span>
+
+<span class="badge bg-warning text-dark">OpenFeign</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    AUCTION SERVICE
+=========================================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+<div id="documentation-gallery">
+
+<a href="img/auction-service.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/auction-service.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<h2 class="fw-bold">
+
+<i class="fa-solid fa-gavel text-danger"></i>
+
+Auction Service
+
+</h2>
+
+<p class="mt-4">
+
+The Auction Service is the heart of the
+entire platform.
+
+It manages auction creation,
+live bidding,
+winner selection,
+auction scheduling,
+payment eligibility,
+and bid history.
+
+A scheduled background process
+automatically activates,
+ends,
+and updates auctions based on
+their configured start and end times.
+
+The service also integrates with
+Payment Service and Notification Service
+through Kafka and OpenFeign.
+
+</p>
+
+<h5>
+
+Core Features
+
+</h5>
+
+<ul>
+
+<li>Create Auction</li>
+
+<li>Start Auction Automatically</li>
+
+<li>Accept Live Bids</li>
+
+<li>Track Highest Bid</li>
+
+<li>Select Winner</li>
+
+<li>Manage Bid History</li>
+
+<li>Auction Scheduler</li>
+
+<li>Winner Notification</li>
+
+<li>Payment Trigger</li>
+
+<li>Retry Logic</li>
+
+</ul>
+
+<h5>
+
+Technology Used
+
+</h5>
+
+<div class="mt-3">
+
+<span class="badge bg-primary">Spring Boot</span>
+
+<span class="badge bg-danger">Kafka</span>
+
+<span class="badge bg-warning text-dark">OpenFeign</span>
+
+<span class="badge bg-success">Resilience4j</span>
+
+<span class="badge bg-dark">Docker</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    AUCTION LIFECYCLE
+=========================================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">
+
+Auction Lifecycle
+
+</h2>
+
+<p class="lead text-muted">
+
+Complete lifecycle followed by every auction.
+
+</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-lg-12">
+
+<div id="documentation-gallery">
+
+<a href="img/auction-lifecycle.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/auction-lifecycle.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+</div>
+
+</div>
+
+<div class="row mt-5">
+
+<div class="col-md-3">
+
+<div class="card text-center shadow h-100">
+
+<div class="card-body">
+
+<h5>1. Created</h5>
+
+<p>
+Seller creates auction.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card text-center shadow h-100">
+
+<div class="card-body">
+
+<h5>2. Active</h5>
+
+<p>
+Users place bids in real time.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card text-center shadow h-100">
+
+<div class="card-body">
+
+<h5>3. Winner Selected</h5>
+
+<p>
+Highest bidder becomes winner.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card text-center shadow h-100">
+
+<div class="card-body">
+
+<h5>4. Payment</h5>
+
+<p>
+Winner completes payment before deadline.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    PAYMENT SERVICE
+=========================================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="row align-items-center flex-lg-row-reverse">
+
+<div class="col-lg-6">
+
+<div id="documentation-gallery">
+
+<a href="img/payment-service.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/payment-service.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+</div>
+
+<div class="col-lg-6">
+
+<span class="badge bg-warning text-dark mb-3">
+Secure Transaction
+</span>
+
+<h2 class="fw-bold">
+<i class="fa-solid fa-credit-card text-warning"></i>
+Payment Service
+</h2>
+
+<p class="mt-4">
+
+The Payment Service securely handles all winner transactions after an
+auction ends. It integrates with Razorpay for payment processing,
+verifies payment signatures, updates auction status and notifies
+other services after successful payment.
+
+</p>
+
+<h5 class="mt-4">Responsibilities</h5>
+
+<ul>
+
+<li>Create Razorpay Orders</li>
+
+<li>Verify Payment Signature</li>
+
+<li>Update Payment Status</li>
+
+<li>Notify Auction Service</li>
+
+<li>Generate Payment History</li>
+
+<li>Handle Failed Transactions</li>
+
+<li>Payment Retry Mechanism</li>
+
+</ul>
+
+<h5 class="mt-4">Technology</h5>
+
+<div class="mt-3">
+
+<span class="badge bg-primary">Spring Boot</span>
+
+<span class="badge bg-success">Razorpay</span>
+
+<span class="badge bg-danger">Kafka</span>
+
+<span class="badge bg-dark">MySQL</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    NOTIFICATION SERVICE
+=========================================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<div id="documentation-gallery">
+
+<a href="img/notification-service.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/notification-service.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<span class="badge bg-info text-dark mb-3">
+
+Event Driven Communication
+
+</span>
+
+<h2 class="fw-bold">
+
+<i class="fa-solid fa-bell text-info"></i>
+
+Notification Service
+
+</h2>
+
+<p class="mt-4">
+
+The Notification Service listens to Kafka topics and instantly informs
+users whenever important events occur within the platform.
+
+Notifications are automatically triggered when:
+
+</p>
+
+<ul>
+
+<li>New Item Added</li>
+
+<li>Auction Started</li>
+
+<li>Auction Ended</li>
+
+<li>Winner Selected</li>
+
+<li>Payment Successful</li>
+
+<li>Payment Failed</li>
+
+<li>Future Email & SMS Support</li>
+
+</ul>
+
+<div class="mt-4">
+
+<span class="badge bg-danger">Kafka Consumer</span>
+
+<span class="badge bg-primary">Spring Boot</span>
+
+<span class="badge bg-success">REST API</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    API GATEWAY
+=========================================================== -->
+
+<section class="py-5 bg-dark text-white">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">
+
+API Gateway
+
+</h2>
+
+<p class="lead">
+
+Single Entry Point for all Microservices
+
+</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-lg-6">
+
+<div id="documentation-gallery">
+
+<a href="img/api-gateway.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/api-gateway.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+</div>
+
+<div class="col-lg-6">
+
+<p>
+
+Spring Cloud Gateway acts as the central access point for every client
+request. It validates JWT tokens, forwards requests to the appropriate
+microservice, performs routing and improves security by hiding internal
+service endpoints.
+
+</p>
+
+<ul>
+
+<li>JWT Authentication</li>
+
+<li>Request Routing</li>
+
+<li>Load Balancing</li>
+
+<li>Central Security</li>
+
+<li>Service Discovery Integration</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    EUREKA SERVICE DISCOVERY
+=========================================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h2 class="fw-bold">
+
+Eureka Discovery Server
+
+</h2>
+
+<p class="mt-4">
+
+Eureka Server enables automatic service registration and discovery.
+
+Instead of hardcoding URLs, each microservice registers itself with
+Eureka and discovers other services dynamically.
+
+This improves scalability and fault tolerance.
+
+</p>
+
+<ul>
+
+<li>Automatic Registration</li>
+
+<li>Dynamic Discovery</li>
+
+<li>Health Monitoring</li>
+
+<li>Load Balancing</li>
+
+<li>Cloud Ready Architecture</li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-6">
+
+<div id="documentation-gallery">
+
+<a href="img/eureka.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/eureka.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    KAFKA EVENT FLOW
+=========================================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">
+
+Kafka Event Flow
+
+</h2>
+
+<p class="lead text-muted">
+
+Asynchronous communication between services
+
+</p>
+
+</div>
+
+<div class="text-center">
+
+<div id="documentation-gallery">
+
+<a href="img/kafka-flow.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/kafka-flow.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+</div>
+
+<div class="row mt-5">
+
+    <div class="col-lg-12">
+
+        <div class="card shadow">
+
+            <div class="card-body text-center">
+
+                <div class="d-flex flex-wrap justify-content-center align-items-center gap-2">
+
+                    <span class="badge bg-primary p-3">Seller Uploads Item</span>
+
+                    <span class="fs-3">➜</span>
+
+                    <span class="badge bg-success p-3">Item Service</span>
+
+                    <span class="fs-3">➜</span>
+
+                    <span class="badge bg-warning text-dark p-3">Kafka Topic</span>
+
+                    <span class="fs-3">➜</span>
+
+                    <span class="badge bg-info text-dark p-3">Notification Service</span>
+
+                    <span class="fs-3">➜</span>
+
+                    <span class="badge bg-dark p-3">Interested Users</span>
+
+                </div>
+
+                <hr class="my-4">
+
+                <div class="d-flex flex-wrap justify-content-center align-items-center gap-2">
+
+                    <span class="badge bg-secondary p-3">Users Place Bids</span>
+
+                    <span class="fs-3">➜</span>
+
+                    <span class="badge bg-danger p-3">Auction Ends</span>
+
+                    <span class="fs-3">➜</span>
+
+                    <span class="badge bg-warning text-dark p-3">Winner Selected</span>
+
+                    <span class="fs-3">➜</span>
+
+                    <span class="badge bg-success p-3">Payment Service</span>
+
+                    <span class="fs-3">➜</span>
+
+                    <span class="badge bg-info text-dark p-3">Notification Service</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    JWT AUTHENTICATION FLOW
+=========================================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">
+
+JWT Authentication Flow
+
+</h2>
+
+</div>
+
+<div class="text-center">
+
+<div id="documentation-gallery">
+
+<a href="img/jwt-flow.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/jwt-flow.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+</div>
+
+<div class="row mt-5 justify-content-center align-items-center text-center">
+
+    <div class="col-auto">
+        <div class="badge bg-primary p-3">User Login</div>
+    </div>
+
+    <div class="col-auto fs-3">➜</div>
+
+    <div class="col-auto">
+        <div class="badge bg-success p-3">User Service</div>
+    </div>
+
+    <div class="col-auto fs-3">➜</div>
+
+    <div class="col-auto">
+        <div class="badge bg-warning text-dark p-3">JWT Generated</div>
+    </div>
+
+    <div class="col-auto fs-3">➜</div>
+
+    <div class="col-auto">
+        <div class="badge bg-info p-3">Client Stores Token</div>
+    </div>
+
+    <div class="col-auto fs-3">➜</div>
+
+    <div class="col-auto">
+        <div class="badge bg-danger p-3">API Gateway</div>
+    </div>
+
+    <div class="col-auto fs-3">➜</div>
+
+    <div class="col-auto">
+        <div class="badge bg-secondary p-3">JWT Validation</div>
+    </div>
+
+    <div class="col-auto fs-3">➜</div>
+
+    <div class="col-auto">
+        <div class="badge bg-dark p-3">Authorized Microservice</div>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    DOCKER DEPLOYMENT
+=========================================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+<div id="documentation-gallery">
+
+<a href="img/docker-deployment.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/docker-deployment.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<h2 class="fw-bold">
+
+Docker Deployment
+
+</h2>
+
+<p class="mt-4">
+
+Each microservice is containerized using Docker.
+
+Docker Compose orchestrates API Gateway, Eureka, Kafka,
+MySQL and every business service, enabling easy deployment
+and consistent execution across development and production
+environments.
+
+</p>
+
+<ul>
+
+<li>Independent Containers</li>
+
+<li>Docker Compose</li>
+
+<li>Scalable Deployment</li>
+
+<li>Environment Isolation</li>
+
+<li>Easy Cloud Migration</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    DATABASE DESIGN
+=========================================================== -->
+
+<section id="database" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<span class="badge bg-success">Database Design</span>
+
+<h2 class="display-5 fw-bold mt-3">
+
+Database Architecture
+
+</h2>
+
+<p class="lead text-muted">
+
+Each microservice manages its own database tables, ensuring loose coupling,
+data isolation, and independent scalability.
+
+</p>
+
+</div>
+
+<!-- ER Diagram -->
+
+<div class="row mb-5">
+
+<div class="col-lg-12 text-center">
+
+<div id="documentation-gallery">
+
+<a href="img/database-er-diagram.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/database-er-diagram.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+<p class="text-muted mt-3">
+
+Figure: Entity Relationship Diagram of the Auction Microservices Platform
+
+</p>
+
+</div>
+
+</div>
+
+<!-- Database Tables -->
+
+<div class="row g-4">
+
+<!-- USER -->
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-header bg-primary text-white">
+
+<h4>User</h4>
+
+</div>
+
+<div class="card-body">
+
+<ul class="list-group list-group-flush">
+
+<li class="list-group-item"><b>user_id</b> (PK)</li>
+
+<li class="list-group-item">name</li>
+
+<li class="list-group-item">email</li>
+
+<li class="list-group-item">password</li>
+
+<li class="list-group-item">role</li>
+
+<li class="list-group-item">phone</li>
+
+<li class="list-group-item">created_at</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ITEM -->
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-header bg-success text-white">
+
+<h4>Item</h4>
+
+</div>
+
+<div class="card-body">
+
+<ul class="list-group list-group-flush">
+
+<li class="list-group-item"><b>item_id</b> (PK)</li>
+
+<li class="list-group-item">seller_id</li>
+
+<li class="list-group-item">title</li>
+
+<li class="list-group-item">description</li>
+
+<li class="list-group-item">category</li>
+
+<li class="list-group-item">image_url</li>
+
+<li class="list-group-item">base_price</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- AUCTION -->
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-header bg-danger text-white">
+
+<h4>Auction</h4>
+
+</div>
+
+<div class="card-body">
+
+<ul class="list-group list-group-flush">
+
+<li class="list-group-item"><b>auction_id</b> (PK)</li>
+
+<li class="list-group-item">item_id</li>
+
+<li class="list-group-item">seller_id</li>
+
+<li class="list-group-item">highest_bid</li>
+
+<li class="list-group-item">highest_bidder</li>
+
+<li class="list-group-item">status</li>
+
+<li class="list-group-item">start_time</li>
+
+<li class="list-group-item">end_time</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- BID -->
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-header bg-warning">
+
+<h4>Bid</h4>
+
+</div>
+
+<div class="card-body">
+
+<ul class="list-group list-group-flush">
+
+<li class="list-group-item"><b>bid_id</b> (PK)</li>
+
+<li class="list-group-item">auction_id</li>
+
+<li class="list-group-item">bidder_id</li>
+
+<li class="list-group-item">bid_amount</li>
+
+<li class="list-group-item">bid_time</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PAYMENT -->
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-header bg-info text-white">
+
+<h4>Payment</h4>
+
+</div>
+
+<div class="card-body">
+
+<ul class="list-group list-group-flush">
+
+<li class="list-group-item"><b>payment_id</b> (PK)</li>
+
+<li class="list-group-item">auction_id</li>
+
+<li class="list-group-item">winner_id</li>
+
+<li class="list-group-item">amount</li>
+
+<li class="list-group-item">payment_status</li>
+
+<li class="list-group-item">payment_date</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- NOTIFICATION -->
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-header bg-secondary text-white">
+
+<h4>Notification</h4>
+
+</div>
+
+<div class="card-body">
+
+<ul class="list-group list-group-flush">
+
+<li class="list-group-item"><b>notification_id</b> (PK)</li>
+
+<li class="list-group-item">user_id</li>
+
+<li class="list-group-item">message</li>
+
+<li class="list-group-item">type</li>
+
+<li class="list-group-item">is_read</li>
+
+<li class="list-group-item">created_at</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Relationships -->
+
+<div class="row mt-5">
+
+<div class="col-lg-12">
+
+<div class="card shadow">
+
+<div class="card-header bg-dark text-white">
+
+<h3>Entity Relationships</h3>
+
+</div>
+
+<div class="card-body">
+
+<ul>
+
+<li>A User can own multiple Items.</li>
+
+<li>Each Item belongs to exactly one Seller.</li>
+
+<li>Each Item can have one Auction.</li>
+
+<li>An Auction can contain many Bids.</li>
+
+<li>Each Bid belongs to one Bidder.</li>
+
+<li>The highest Bid determines the Winner.</li>
+
+<li>The Winner completes one Payment.</li>
+
+<li>Notifications are generated for multiple events across services.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Database Highlights -->
+
+<div class="row mt-5">
+
+<div class="col-lg-12">
+
+<div class="alert alert-success">
+
+<h4>Database Highlights</h4>
+
+<ul class="mb-0">
+
+<li>Normalized relational schema.</li>
+
+<li>Primary and foreign key constraints.</li>
+
+<li>Indexed frequently queried columns.</li>
+
+<li>Supports high-volume bidding operations.</li>
+
+<li>Designed for independent microservice databases.</li>
+
+<li>Optimized for scalability and maintainability.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ==========================================================
+                    REST API DOCUMENTATION
+=========================================================== -->
+
+<section id="api-docs" class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<span class="badge bg-danger">Developer Reference</span>
+
+<h2 class="display-5 fw-bold mt-3">
+
+REST API Documentation
+
+</h2>
+
+<p class="lead text-muted">
+
+The Auction Microservices Platform exposes secure RESTful APIs
+for authentication, auction management, bidding,
+payments, and notifications.
+
+</p>
+
+</div>
+
+<!-- ================= Authentication ================= -->
+
+<div class="card shadow mb-5">
+
+<div class="card-header bg-primary text-white">
+
+<h3>User Authentication APIs</h3>
+
+</div>
+
+<div class="card-body">
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Method</th>
+
+<th>Endpoint</th>
+
+<th>Description</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td><span class="badge bg-success">POST</span></td>
+
+<td>/api/auth/register</td>
+
+<td>Create a new user account.</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-success">POST</span></td>
+
+<td>/api/auth/login</td>
+
+<td>Authenticate user and generate JWT token.</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-info">GET</span></td>
+
+<td>/api/users/profile</td>
+
+<td>Retrieve logged-in user profile.</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= Item Service ================= -->
+
+<div class="card shadow mb-5">
+
+<div class="card-header bg-success text-white">
+
+<h3>Item Service APIs</h3>
+
+</div>
+
+<div class="card-body">
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Method</th>
+
+<th>Endpoint</th>
+
+<th>Description</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td><span class="badge bg-success">POST</span></td>
+
+<td>/api/items</td>
+
+<td>Create Item</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-info">GET</span></td>
+
+<td>/api/items</td>
+
+<td>Retrieve all Items</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-warning text-dark">PUT</span></td>
+
+<td>/api/items/{id}</td>
+
+<td>Update Item</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-danger">DELETE</span></td>
+
+<td>/api/items/{id}</td>
+
+<td>Delete Item</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= Auction Service ================= -->
+
+<div class="card shadow mb-5">
+
+<div class="card-header bg-danger text-white">
+
+<h3>Auction Service APIs</h3>
+
+</div>
+
+<div class="card-body">
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Method</th>
+
+<th>Endpoint</th>
+
+<th>Description</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td><span class="badge bg-success">POST</span></td>
+
+<td>/api/auctions</td>
+
+<td>Create Auction</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-info">GET</span></td>
+
+<td>/api/auctions</td>
+
+<td>Get All Auctions</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-info">GET</span></td>
+
+<td>/api/auctions/{id}</td>
+
+<td>Get Auction Details</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-success">POST</span></td>
+
+<td>/api/bids</td>
+
+<td>Place Bid</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-info">GET</span></td>
+
+<td>/api/bids/{auctionId}</td>
+
+<td>View Bid History</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= Payment ================= -->
+
+<div class="card shadow mb-5">
+
+<div class="card-header bg-warning">
+
+<h3>Payment APIs</h3>
+
+</div>
+
+<div class="card-body">
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Method</th>
+
+<th>Endpoint</th>
+
+<th>Description</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td><span class="badge bg-success">POST</span></td>
+
+<td>/api/payment/create-order</td>
+
+<td>Create Razorpay Order</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-success">POST</span></td>
+
+<td>/api/payment/verify</td>
+
+<td>Verify Payment</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-info">GET</span></td>
+
+<td>/api/payment/history</td>
+
+<td>Payment History</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= Notification ================= -->
+
+<div class="card shadow mb-5">
+
+<div class="card-header bg-info text-white">
+
+<h3>Notification APIs</h3>
+
+</div>
+
+<div class="card-body">
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Method</th>
+
+<th>Endpoint</th>
+
+<th>Description</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td><span class="badge bg-info">GET</span></td>
+
+<td>/api/notifications</td>
+
+<td>Get User Notifications</td>
+
+</tr>
+
+<tr>
+
+<td><span class="badge bg-warning text-dark">PUT</span></td>
+
+<td>/api/notifications/read/{id}</td>
+
+<td>Mark Notification as Read</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= Sample Request ================= -->
+
+<div class="card shadow">
+
+<div class="card-header bg-dark text-white">
+
+<h3>Sample Login Request</h3>
+
+</div>
+
+<div class="card-body">
+
+<pre><code>{
+    "email": "user@example.com",
+    "password": "password123"
+}</code></pre>
+
+<h5 class="mt-4">Sample Response</h5>
+
+<pre><code>{
+    "token":"eyJhbGciOiJIUzI1NiIs...",
+    "role":"SELLER",
+    "userId":15
+}</code></pre>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ==========================================================
+                    PROJECT STRUCTURE
+=========================================================== -->
+
+<section id="project-structure" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<span class="badge bg-dark">Project Organization</span>
+
+<h2 class="display-5 fw-bold mt-3">
+
+Project Structure
+
+</h2>
+
+<p class="lead text-muted">
+
+The Auction Microservices Platform follows a modular architecture where
+each microservice is developed as an independent Spring Boot application.
+This separation enables scalability, maintainability, and independent deployment.
+
+</p>
+
+</div>
+
+<!-- Folder Structure -->
+
+<div class="card shadow mb-5">
+
+<div class="card-header bg-dark text-white">
+
+<h3>Directory Structure</h3>
+
+</div>
+
+<div class="card-body">
+
+<pre class="mb-0"><code>
+Auction-Service/
+│
+├── api-gateway/
+│   ├── src/
+│   ├── pom.xml
+│   └── Dockerfile
+│
+├── eureka-server/
+│   ├── src/
+│   ├── pom.xml
+│   └── Dockerfile
+│
+├── user-service/
+│   ├── controller/
+│   ├── service/
+│   ├── repository/
+│   ├── entity/
+│   ├── security/
+│   └── Dockerfile
+│
+├── item-service/
+│   ├── controller/
+│   ├── kafka/
+│   ├── repository/
+│   ├── entity/
+│   └── Dockerfile
+│
+├── auction-service/
+│   ├── controller/
+│   ├── scheduler/
+│   ├── kafka/
+│   ├── service/
+│   ├── repository/
+│   └── Dockerfile
+│
+├── payment-service/
+│   ├── controller/
+│   ├── razorpay/
+│   ├── service/
+│   └── Dockerfile
+│
+├── notification-service/
+│   ├── kafka/
+│   ├── email/
+│   ├── service/
+│   └── Dockerfile
+│
+├── docker-compose.yml
+├── README.md
+└── pom.xml
+</code></pre>
+
+</div>
+
+</div>
+
+<!-- Microservice Summary -->
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h4><i class="fa-solid fa-user text-primary"></i> User Service</h4>
+
+<p>
+
+Handles user registration, authentication, profile management,
+JWT generation and role-based authorization.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h4><i class="fa-solid fa-box text-success"></i> Item Service</h4>
+
+<p>
+
+Responsible for product listing, category management,
+image storage and Kafka event publishing.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h4><i class="fa-solid fa-gavel text-danger"></i> Auction Service</h4>
+
+<p>
+
+Manages auction lifecycle, bid processing,
+winner selection and scheduler execution.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h4><i class="fa-solid fa-credit-card text-warning"></i> Payment Service</h4>
+
+<p>
+
+Processes payments, verifies Razorpay signatures,
+and updates auction payment status.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h4><i class="fa-solid fa-bell text-info"></i> Notification Service</h4>
+
+<p>
+
+Consumes Kafka events and sends notifications
+for auctions, bids and payments.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h4><i class="fa-solid fa-cloud text-secondary"></i> Infrastructure</h4>
+
+<p>
+
+API Gateway, Eureka Server, Docker,
+Kafka and ELK Stack provide the cloud-native foundation.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Build Tools -->
+
+<div class="row mt-5">
+
+<div class="col-lg-12">
+
+<div class="card shadow">
+
+<div class="card-header bg-primary text-white">
+
+<h3>Build & Deployment Tools</h3>
+
+</div>
+
+<div class="card-body">
+
+<div class="row text-center">
+
+<div class="col-md-2">
+<i class="fab fa-java fa-3x text-danger"></i>
+<h6 class="mt-3">Java 17</h6>
+</div>
+
+<div class="col-md-2">
+<i class="fas fa-leaf fa-3x text-success"></i>
+<h6 class="mt-3">Spring Boot</h6>
+</div>
+
+<div class="col-md-2">
+<i class="fab fa-docker fa-3x text-info"></i>
+<h6 class="mt-3">Docker</h6>
+</div>
+
+<div class="col-md-2">
+<i class="fas fa-database fa-3x text-primary"></i>
+<h6 class="mt-3">MySQL</h6>
+</div>
+
+<div class="col-md-2">
+<i class="fas fa-stream fa-3x text-warning"></i>
+<h6 class="mt-3">Kafka</h6>
+</div>
+
+<div class="col-md-2">
+<i class="fab fa-git-alt fa-3x text-dark"></i>
+<h6 class="mt-3">Git</h6>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ==========================================================
+                    ELK STACK LOGGING
+=========================================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<span class="badge bg-dark">Monitoring</span>
+
+<h2 class="display-5 fw-bold mt-3">
+Centralized Logging with ELK Stack
+</h2>
+
+<p class="lead text-muted">
+
+Application logs from every microservice are collected,
+processed and visualized using Elasticsearch,
+Logstash and Kibana.
+
+</p>
+
+</div>
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<div id="documentation-gallery">
+
+<a href="img/elk-stack.png"
+   data-pswp-width="1920"
+   data-pswp-height="1080">
+
+<img
+src="img/elk-stack.png"
+class="img-fluid rounded shadow"
+alt="Architecture">
+
+</a>
+
+</div>
+</div>
+
+<div class="col-lg-6">
+
+<h4>Logging Pipeline</h4>
+
+<ul>
+
+<li>Spring Boot Services generate logs.</li>
+
+<li>Logstash collects application logs.</li>
+
+<li>Elasticsearch indexes log data.</li>
+
+<li>Kibana visualizes dashboards and analytics.</li>
+
+<li>Quick troubleshooting and monitoring.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    PERFORMANCE
+=========================================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="display-5 fw-bold">
+
+Performance Optimizations
+
+</h2>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-bolt fa-3x text-warning mb-3"></i>
+
+<h4>Kafka</h4>
+
+<p>
+
+Asynchronous messaging enables loose coupling and high throughput.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-shield-halved fa-3x text-success mb-3"></i>
+
+<h4>Resilience4j</h4>
+
+<p>
+
+Retry and Circuit Breaker patterns improve fault tolerance.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-database fa-3x text-primary mb-3"></i>
+
+<h4>Database Indexing</h4>
+
+<p>
+
+Frequently queried columns are indexed to improve response time.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    SECURITY
+=========================================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="display-5 fw-bold">
+
+Security Features
+
+</h2>
+
+</div>
+
+<div class="row">
+
+<div class="col-lg-6">
+
+<ul class="list-group">
+
+<li class="list-group-item">JWT Authentication</li>
+
+<li class="list-group-item">Role-Based Authorization</li>
+
+<li class="list-group-item">Spring Security</li>
+
+<li class="list-group-item">BCrypt Password Encryption</li>
+
+<li class="list-group-item">API Gateway Validation</li>
+
+<li class="list-group-item">Secure REST APIs</li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-6">
+
+<img src="img/security.png"
+class="img-fluid rounded shadow">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    CHALLENGES
+=========================================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="display-5 fw-bold">
+
+Challenges & Solutions
+
+</h2>
+
+</div>
+
+<div class="accordion" id="challengeAccordion">
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button"
+data-bs-toggle="collapse"
+data-bs-target="#c1">
+
+Real-Time Auction Synchronization
+
+</button>
+
+</h2>
+
+<div id="c1"
+class="accordion-collapse collapse show">
+
+<div class="accordion-body">
+
+Implemented scheduled tasks and Kafka events to synchronize auction states across services.
+
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button collapsed"
+data-bs-toggle="collapse"
+data-bs-target="#c2">
+
+Service Communication
+
+</button>
+
+</h2>
+
+<div id="c2"
+class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+Used Spring Cloud OpenFeign for synchronous communication and Kafka for asynchronous event-driven messaging.
+
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button collapsed"
+data-bs-toggle="collapse"
+data-bs-target="#c3">
+
+Fault Tolerance
+
+</button>
+
+</h2>
+
+<div id="c3"
+class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+Integrated Resilience4j Retry and Circuit Breaker to gracefully handle temporary service failures.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    FUTURE ENHANCEMENTS
+=========================================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="display-5 fw-bold">
+
+Future Enhancements
+
+</h2>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="card shadow text-center h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-cloud fa-3x text-primary"></i>
+
+<h5 class="mt-3">Kubernetes</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow text-center h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-chart-line fa-3x text-success"></i>
+
+<h5 class="mt-3">Prometheus & Grafana</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow text-center h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-robot fa-3x text-danger"></i>
+
+<h5 class="mt-3">AI Recommendation</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow text-center h-100">
+
+<div class="card-body">
+
+<i class="fa-solid fa-mobile-screen fa-3x text-warning"></i>
+
+<h5 class="mt-3">Mobile Application</h5>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    PROJECT OUTCOME
+=========================================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="text-center">
+
+<h2 class="display-5 fw-bold">
+
+Project Outcome
+
+</h2>
+
+<p class="lead mt-4">
+
+The Auction Microservices Platform demonstrates the design and implementation
+of an enterprise-grade distributed system using Spring Boot Microservices.
+The project showcases modern backend engineering practices including
+API Gateway, Eureka Service Discovery, Kafka event-driven communication,
+JWT security, Docker containerization, centralized logging with ELK,
+fault tolerance with Resilience4j, and scalable RESTful APIs.
+
+</p>
+
+<a href="https://github.com/poornachandra35/Auction-Service"
+class="btn btn-dark btn-lg mt-3"
+target="_blank">
+
+<i class="fab fa-github"></i>
+
+View Source Code
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    FOOTER
+=========================================================== -->
+
+<footer class="bg-dark text-white py-5">
+
+<div class="container text-center">
+
+<h3>Poornachandra S K</h3>
+
+<p>
+
+Java Backend Developer • Spring Boot • Microservices • Kafka • Docker
+
+</p>
+
+<div class="mt-3">
+
+<a href="https://github.com/poornachandra35"
+target="_blank"
+class="btn btn-outline-light">
+
+<i class="fab fa-github"></i>
+
+GitHub
+
+</a>
+
+</div>
+
+<hr class="my-4">
+
+<p class="mb-0">
+
+© 2026 Poornachandra S K. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/main.js"></script>
+<script type="module">
+
+import PhotoSwipeLightbox from 'https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe-lightbox.esm.min.js';
+
+const lightbox = new PhotoSwipeLightbox({
+
+gallery:'#documentation-gallery',
+
+children:'a',
+
+pswpModule:()=>import('https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe.esm.min.js')
+
+});
+
+lightbox.init();
+
+</script>
+</body>
+
+</html>
