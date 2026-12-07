@@ -15,11 +15,11 @@ Live site: <https://poornachandra35.github.io/portfolio/>
 ## Commands
 
 ```bash
-npm install       # install dev dependencies (Vite, sharp)
+npm install       # install dev dependencies (Vite, sharp, pdfkit)
 npm run dev       # local dev server at http://127.0.0.1:5173
-npm run build     # production build, published to the repository root
+npm run build     # résumé PDF + production build, published to the repository root
 npm run preview   # build, then serve the published site at http://127.0.0.1:4173/portfolio/
-npm run assets    # regenerate optimised images in public/assets/img
+npm run assets    # regenerate the social preview card in public/assets/img
 ```
 
 ## How publishing works
@@ -56,7 +56,8 @@ site/                      Vite project root
     components/            shared section heading and icon set
     js/
       main.js              entry point
-      modules/             navigation, scroll reveal, typewriter, project filters
+      modules/             navigation, scroll reveal, typewriter, project filters,
+                           ambient canvas background
     styles/                tokens, base, layout and per-section stylesheets
 public/                    copied as-is into the build
   assets/img/              social preview card
