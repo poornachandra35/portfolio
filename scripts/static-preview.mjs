@@ -1,6 +1,6 @@
 /**
- * Minimal static file server that mirrors how GitHub Pages serves the build:
- * /portfolio/ is the site root. Used to verify the production output.
+ * Dependency-free server that mirrors how GitHub Pages serves this repository:
+ * /portfolio/ is the site root and the published files live at the repo root.
  *
  *   node scripts/static-preview.mjs [port]
  */
@@ -9,7 +9,7 @@ import { createReadStream, existsSync, statSync } from 'node:fs';
 import path from 'node:path';
 
 const port = Number(process.argv[2] || 4173);
-const root = path.resolve(import.meta.dirname, '..', 'dist');
+const root = path.resolve(import.meta.dirname, '..');
 const prefix = '/portfolio';
 
 const types = {
@@ -52,5 +52,5 @@ const server = createServer((req, res) => {
 });
 
 server.listen(port, '127.0.0.1', () => {
-  console.log(`Serving dist/ at http://127.0.0.1:${port}${prefix}/`);
+  console.log(`Serving the published site at http://127.0.0.1:${port}${prefix}/`);
 });
