@@ -13,8 +13,8 @@
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.006)),
-    rgba(9, 13, 20, 0.4);
+    linear-gradient(180deg, rgba(29, 78, 216, 0.03), rgba(29, 78, 216, 0.006)),
+    #ffffff;
   transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
 }
 
@@ -52,7 +52,7 @@
   gap: 1.1rem;
   margin-top: 1rem;
   padding-top: 0.9rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid var(--line);
 }
 
 .edu-meta li {

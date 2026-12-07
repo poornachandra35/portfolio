@@ -27,7 +27,7 @@
 }
 
 .filter-btn.is-active {
-  color: #1b1206;
+  color: #ffffff;
   background: var(--accent);
   border-color: var(--accent);
 }
@@ -45,8 +45,8 @@
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.008)),
-    rgba(9, 13, 20, 0.6);
+    linear-gradient(180deg, rgba(29, 78, 216, 0.035), rgba(29, 78, 216, 0.008)),
+    #ffffff;
   overflow: hidden;
   transition:
     border-color 0.35s var(--ease),
@@ -132,8 +132,8 @@
   padding: clamp(1.35rem, 3vw, 2rem);
   border-left: 1px solid var(--line);
   background:
-    radial-gradient(120% 80% at 100% 0%, rgba(242, 165, 95, 0.1), transparent 60%),
-    rgba(255, 255, 255, 0.015);
+    radial-gradient(120% 80% at 100% 0%, rgba(29, 78, 216, 0.08), transparent 62%),
+    rgba(29, 78, 216, 0.015);
 }
 
 .metrics-label {
@@ -180,7 +180,7 @@
   padding: clamp(1.15rem, 2.4vw, 1.5rem);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.005));
+  background: linear-gradient(180deg, rgba(29, 78, 216, 0.025), rgba(29, 78, 216, 0.004)), #ffffff;
   transition:
     border-color 0.3s var(--ease),
     transform 0.3s var(--ease),
@@ -190,7 +190,7 @@
 .project-card:hover {
   border-color: var(--accent-line);
   transform: translateY(-3px);
-  box-shadow: 0 22px 48px -34px rgba(0, 0, 0, 0.9);
+  box-shadow: 0 22px 48px -34px rgba(17, 44, 84, 0.35);
 }
 
 .project-card-head {
@@ -209,7 +209,7 @@
 .project-index {
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  color: rgba(255, 255, 255, 0.18);
+  color: rgba(11, 26, 48, 0.24);
 }
 
 .project-summary {

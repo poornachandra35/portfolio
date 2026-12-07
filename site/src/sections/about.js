@@ -28,14 +28,6 @@ export default function about({ profile }) {
         </div>
 
         <aside class="about-aside">
-          <figure class="portrait-card reveal">
-            <img src="assets/img/portrait.webp" width="860" height="1010" alt="Portrait of Poornachandra S K" loading="lazy" decoding="async" />
-            <figcaption>
-              <span class="portrait-name">${profile.name}</span>
-              <span class="portrait-role">Java Developer · ${profile.companyShort}</span>
-            </figcaption>
-          </figure>
-
           <dl class="facts reveal">
             ${facts}
           </dl>

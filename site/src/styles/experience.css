@@ -13,7 +13,7 @@
   top: 1.6rem;
   bottom: 1.6rem;
   width: 1px;
-  background: linear-gradient(180deg, var(--accent-line), rgba(255, 255, 255, 0.06) 45%, transparent);
+  background: linear-gradient(180deg, var(--accent-line), var(--line) 45%, transparent);
 }
 
 .timeline-item {
@@ -41,8 +41,8 @@
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.008)),
-    rgba(9, 13, 20, 0.55);
+    linear-gradient(180deg, rgba(29, 78, 216, 0.035), rgba(29, 78, 216, 0.008)),
+    #ffffff;
   transition:
     border-color 0.3s var(--ease),
     transform 0.3s var(--ease);
@@ -55,7 +55,7 @@
 
 .timeline-item--current .timeline-card {
   border-color: var(--accent-line);
-  box-shadow: 0 20px 60px -40px rgba(242, 165, 95, 0.55);
+  box-shadow: 0 22px 55px -40px rgba(29, 78, 216, 0.5);
 }
 
 .timeline-head {

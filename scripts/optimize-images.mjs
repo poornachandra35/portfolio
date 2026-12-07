@@ -7,14 +7,7 @@ import path from 'node:path';
 import sharp from 'sharp';
 
 const root = path.resolve(import.meta.dirname, '..');
-const src = (name) => path.join(root, 'assets-src', name);
 const out = (...parts) => path.join(root, 'public', 'assets', 'img', ...parts);
-
-const webp = (pipe) => pipe.webp({ quality: 82, effort: 5, smartSubsample: true });
-
-await webp(sharp(src('portrait-source.png')).resize({ width: 860, withoutEnlargement: true })).toFile(
-  out('portrait.webp'),
-);
 
 const ogSvg = `
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">

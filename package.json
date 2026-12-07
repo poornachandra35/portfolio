@@ -6,11 +6,13 @@
   "description": "Personal portfolio of Poornachandra S K — Java Developer working with Spring Boot, microservices and Spring AI.",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/publish-build.mjs",
-    "preview": "vite build && node scripts/publish-build.mjs && node scripts/static-preview.mjs",
+    "build": "node scripts/build-resume.mjs && vite build && node scripts/publish-build.mjs",
+    "preview": "node scripts/build-resume.mjs && vite build && node scripts/publish-build.mjs && node scripts/static-preview.mjs",
+    "resume": "node scripts/build-resume.mjs",
     "assets": "node scripts/optimize-images.mjs"
   },
   "devDependencies": {
+    "pdfkit": "^0.21.0",
     "sharp": "^0.34.5",
     "vite": "^7.2.2"
   }

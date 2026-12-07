@@ -59,15 +59,14 @@ site/                      Vite project root
       modules/             navigation, scroll reveal, typewriter, project filters
     styles/                tokens, base, layout and per-section stylesheets
 public/                    copied as-is into the build
-  assets/img/              optimised portrait + social preview
+  assets/img/              social preview card
   assets/resume/           downloadable résumé PDF
   assets/certificates/     certificate PDFs
   favicon.svg / .ico, robots.txt, sitemap.xml, google…html
-assets-src/                original artwork resized by npm run assets
 scripts/
   publish-build.mjs        copies dist/ to the repository root
   static-preview.mjs       dependency-free server for checking the published site
-  optimize-images.mjs      generates the optimised WebP portrait and social image
+  optimize-images.mjs      regenerates the social preview card
 ```
 
 ## Editing content
