@@ -1,0 +1,85 @@
+export const certifications = [
+  {
+    name: 'Agentic AI Certified Foundations Associate',
+    issuer: 'Oracle',
+    date: 'Jul 2026',
+    url: 'https://catalog-education.oracle.com/pls/certview/sharebadge?id=46A3D47389396E02CB77013AFE8A27FD1CB3C6CFEBB8CB0A6E56D960441A9AE1',
+  },
+  {
+    name: 'Generative AI for Java and Spring Developers',
+    issuer: 'IBM · Coursera',
+    date: 'Jun 2026',
+    url: 'https://coursera.org/share/e1d5768f54bc6f354c7d92c741b977ab',
+  },
+  {
+    name: 'AWS Cloud Practitioner Training (CLF-C02)',
+    issuer: 'Coursera',
+    date: 'Dec 2025',
+  },
+  {
+    name: 'Modern API Development',
+    issuer: 'Edureka',
+    date: 'Dec 2025',
+    url: 'https://coursera.org/share/744267d008b7af37ff9fec2847bba7aa',
+  },
+  {
+    name: 'Python: CNN, ANN & RNN',
+    issuer: 'EDUCBA',
+    date: 'Nov 2025',
+    url: 'https://coursera.org/share/38f99d34818aaa766208cd2486e963fd',
+  },
+  {
+    name: 'Pandas & NumPy',
+    issuer: 'Coursera',
+    date: 'Nov 2025',
+    url: 'https://coursera.org/share/b435c9be59529e1b4de6f2baf55b279e',
+  },
+  {
+    name: 'Certified AI Foundations Associate',
+    issuer: 'Oracle',
+    date: 'Oct 2025',
+    url: 'https://catalog-education.oracle.com/pls/certview/sharebadge?id=BA9CB1D5868FBB654DE842AF036357C315A60EAE073F2EF0D3E6636AB2AB8D3F',
+  },
+  {
+    name: 'Cloud 101 — Training Badge',
+    issuer: 'AWS Educate',
+    date: 'Oct 2025',
+    url: 'https://www.credly.com/badges/5fe873a1-0654-4b4f-a42c-b35c5ee5c68e/public_url',
+  },
+  {
+    name: 'Gen AI Academy',
+    issuer: 'Hack2Skills',
+    date: 'Jul 2025',
+    url: 'https://certificate.hack2skill.com/user/genai7/2025H2S04GENAI-A700181',
+  },
+  {
+    name: 'Generative AI with the Gemini API in Vertex AI',
+    issuer: 'Google Cloud Skills Boost',
+    date: 'Jul 2025',
+    url: 'https://coursera.org/share/4625680bd917f5d8d41feda2a7cbcdbc',
+  },
+  {
+    name: 'Inspect Rich Documents with Gemini Multimodality and Multimodal RAG',
+    issuer: 'Google Cloud Skills Boost',
+    date: 'Jun 2025',
+    url: 'https://www.cloudskillsboost.google/public_profiles/b5aea7c5-e3cd-4ea4-bf0e-26ad4b6b5077',
+  },
+  {
+    name: 'Develop GenAI Apps with Gemini and Streamlit',
+    issuer: 'Google Cloud Skills Boost',
+    date: 'Jun 2025',
+    url: 'https://www.cloudskillsboost.google/public_profiles/b5aea7c5-e3cd-4ea4-bf0e-26ad4b6b5077/badges/16417428',
+  },
+  {
+    name: 'Prompt Design in Vertex AI',
+    issuer: 'Google Cloud Skills Boost',
+    date: 'Apr 2025',
+    url: 'https://www.cloudskillsboost.google/public_profiles/b5aea7c5-e3cd-4ea4-bf0e-26ad4b6b5077/badges/15156691',
+  },
+  {
+    name: 'Design Thinking and Innovation',
+    issuer: 'AICTE Training and Learning',
+    date: 'Nov 2024',
+    url: 'assets/certificates/design-thinking-aicte.pdf',
+  },
+];

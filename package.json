@@ -1,0 +1,17 @@
+{
+  "name": "poornachandra-portfolio",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Personal portfolio of Poornachandra S K — Java Developer working with Spring Boot, microservices and Spring AI.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite build && node scripts/static-preview.mjs",
+    "assets": "node scripts/optimize-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "vite": "^7.2.2"
+  }
+}
